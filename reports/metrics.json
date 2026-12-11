@@ -1,0 +1,17 @@
+{
+ "demand": {
+  "test_days": 56,
+  "model_WAPE": 0.1031,
+  "model_MAE": 6.93,
+  "naive_last_week_WAPE": 0.1593,
+  "avg_4_weeks_same_hour_WAPE": 0.1397,
+  "daily_total_WAPE": 0.0477
+ },
+ "fare": {
+  "model_MAE_rs": 5.2,
+  "model_MAPE": 0.0532,
+  "meter_baseline_MAE_rs": 10.42,
+  "meter_baseline_MAPE": 0.1069,
+  "mean_fare_rs": 93.7
+ }
+}
