@@ -1,5 +1,7 @@
 # 🛺 Ride Demand and Fare Prediction (Python, scikit-learn, Streamlit)
 
+**▶ [Try the live app](https://surya-ride-demand-fare.streamlit.app)**
+
 Forecasts **how many ride requests** each zone of a city will get in every hour, and estimates the **fare of a trip** including busy-hour and rain surge.
 Python, pandas, scikit-learn (HistGradientBoosting), Streamlit.
 
