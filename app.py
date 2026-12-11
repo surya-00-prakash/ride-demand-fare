@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from common import VEHICLES, ZONES  # noqa: E402
 from forecast import estimate_fare, forecast_demand, meter_fare  # noqa: E402
 
-st.set_page_config(page_title="Ride Demand and Fare", page_icon="🛺", layout="wide")
+st.set_page_config(page_title="Ride Demand and Fare | Surya Prakash", page_icon="🛺", layout="wide")
 st.markdown("""<style>
 .block-container{padding-top:3.5rem;max-width:1250px}
 .hero{background:linear-gradient(120deg,#7c2d12,#f97316);color:#fff;padding:18px 24px;border-radius:14px;margin-bottom:14px}
